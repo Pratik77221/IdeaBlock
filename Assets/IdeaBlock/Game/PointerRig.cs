@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.XR;
 using UnityEngine.XR;
 
-namespace Xyz.Game
+namespace IdeaBlock.Game
 {
     /// <summary>Something that points and presses: a controller, a pinching hand, or the mouse.</summary>
     public sealed class Pointer

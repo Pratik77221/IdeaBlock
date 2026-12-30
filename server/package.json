@@ -1,5 +1,5 @@
 {
-  "name": "xyz-tower-server",
+  "name": "ideablock-tower-server",
   "private": true,
   "type": "module",
   "engines": { "node": ">=20" },

@@ -1,6 +1,6 @@
 using System.Linq;
 
-namespace Xyz.Core
+namespace IdeaBlock.Core
 {
     /// <summary>
     /// What the tower means. A plan needs ten things, one per layer, and three blocks hold up each of them.

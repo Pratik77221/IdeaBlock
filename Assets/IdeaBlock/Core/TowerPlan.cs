@@ -1,6 +1,6 @@
 using System.Collections.Generic;
 
-namespace Xyz.Core
+namespace IdeaBlock.Core
 {
     /// <summary>One wooden block: a single assumption the plan rests on.</summary>
     public sealed class Assumption

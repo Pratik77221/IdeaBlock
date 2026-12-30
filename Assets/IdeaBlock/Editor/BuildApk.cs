@@ -3,20 +3,20 @@ using UnityEditor;
 using UnityEditor.Build.Reporting;
 using UnityEngine;
 
-namespace Xyz.EditorTools
+namespace IdeaBlock.EditorTools
 {
-    /// <summary>Builds the APK from the menu, or from a command line with -executeMethod Xyz.EditorTools.BuildApk.Build.</summary>
+    /// <summary>Builds the APK from the menu, or from a command line with -executeMethod IdeaBlock.EditorTools.BuildApk.Build.</summary>
     public static class BuildApk
     {
-        const string Output = "Builds/xyz.apk";
+        const string Output = "Builds/ideablock.apk";
 
-        [MenuItem("xyz/Build APK for PICO")]
+        [MenuItem("IdeaBlock/Build APK for PICO")]
         public static void Build()
         {
             Directory.CreateDirectory(Path.GetDirectoryName(Output));
             var report = BuildPipeline.BuildPlayer(new BuildPlayerOptions
             {
-                scenes = new[] { "Assets/XYZ/Scenes/Main.unity" },
+                scenes = new[] { "Assets/IdeaBlock/Scenes/Main.unity" },
                 locationPathName = Output,
                 target = BuildTarget.Android,
                 targetGroup = BuildTargetGroup.Android,

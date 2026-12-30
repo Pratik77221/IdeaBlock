@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Xyz.Game
+namespace IdeaBlock.Game
 {
     /// <summary>The round table, the floor and the light. A virtual room, because the emulator has no real one to show.</summary>
     public static class Room

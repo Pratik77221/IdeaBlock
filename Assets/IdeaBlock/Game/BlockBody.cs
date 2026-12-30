@@ -1,8 +1,8 @@
 using System.Collections.Generic;
 using UnityEngine;
-using Xyz.Core;
+using IdeaBlock.Core;
 
-namespace Xyz.Game
+namespace IdeaBlock.Game
 {
     public enum BodyMode
     {

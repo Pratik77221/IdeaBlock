@@ -22,4 +22,4 @@ yourself. The tower is real physics, not an animation.
 - The room, blocks, textures and sounds are generated in code.
 - Controllers, pinching hands and the mouse all use the same pointing code.
 
-**Still to add by hand:** the name, the video link, the APK link, a licence, and how you used AI tools to make it.
+**Still to add by hand:** the video link, the APK link, a licence, and how you used AI tools to make it.

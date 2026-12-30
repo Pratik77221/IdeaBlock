@@ -6,9 +6,9 @@ using System.Text;
 using Newtonsoft.Json.Linq;
 using UnityEngine;
 using UnityEngine.Networking;
-using Xyz.Core;
+using IdeaBlock.Core;
 
-namespace Xyz.Game
+namespace IdeaBlock.Game
 {
     /// <summary>
     /// Asks Claude to turn a typed plan into a tower. The request goes through the small server in /server, which holds
@@ -25,7 +25,7 @@ namespace Xyz.Game
 
         public IEnumerator Ask(string plan)
         {
-            string server = JObject.Parse(Resources.Load<TextAsset>("xyz-settings").text).Value<string>("towerServer").TrimEnd('/');
+            string server = JObject.Parse(Resources.Load<TextAsset>("ideablock-settings").text).Value<string>("towerServer").TrimEnd('/');
             var reply = new Reply(text => Layers = PlanReader.ReadLayers(text));
             byte[] body = Encoding.UTF8.GetBytes(new JObject { ["plan"] = plan }.ToString());
             using (request = new UnityWebRequest(server + "/tower", "POST", reply, new UploadHandlerRaw(body)))
@@ -74,7 +74,7 @@ namespace Xyz.Game
     /// <summary>Plans that need no internet: three ready-made ones, and the last one Claude built here.</summary>
     public static class PlanShelf
     {
-        const string LastKey = "xyz-last-tower";
+        const string LastKey = "ideablock-last-tower";
 
         public static List<TowerPlan> ReadyMade() =>
             Resources.LoadAll<TextAsset>("Plans").OrderBy(a => a.name).Select(a => PlanReader.ReadSaved(a.text)).Where(p => p != null).ToList();

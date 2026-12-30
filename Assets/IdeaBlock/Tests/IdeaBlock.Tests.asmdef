@@ -1,7 +1,7 @@
 {
-    "name": "Xyz.Tests",
-    "rootNamespace": "Xyz.Tests",
-    "references": [ "Xyz.Core" ],
+    "name": "IdeaBlock.Tests",
+    "rootNamespace": "IdeaBlock.Tests",
+    "references": [ "IdeaBlock.Core" ],
     "includePlatforms": [ "Editor" ],
     "excludePlatforms": [],
     "allowUnsafeCode": false,

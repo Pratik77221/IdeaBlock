@@ -1,8 +1,8 @@
 {
-    "name": "Xyz.Game",
-    "rootNamespace": "Xyz.Game",
-    "references": [ "Xyz.Core", "Unity.InputSystem", "UnityEngine.UI" ],
-    "includePlatforms": [],
+    "name": "IdeaBlock.Editor",
+    "rootNamespace": "IdeaBlock.EditorTools",
+    "references": [],
+    "includePlatforms": [ "Editor" ],
     "excludePlatforms": [],
     "allowUnsafeCode": false,
     "overrideReferences": false,

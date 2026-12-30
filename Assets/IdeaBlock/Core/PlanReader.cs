@@ -5,7 +5,7 @@ using System.Text.RegularExpressions;
 using Newtonsoft.Json;
 using Newtonsoft.Json.Linq;
 
-namespace Xyz.Core
+namespace IdeaBlock.Core
 {
     /// <summary>
     /// Turns text into tower layers. The text can be a saved plan or a reply from Claude, and it may still be

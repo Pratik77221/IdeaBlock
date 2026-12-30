@@ -2,7 +2,7 @@ using System;
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace Xyz.Game
+namespace IdeaBlock.Game
 {
     /// <summary>A button in the room. Pointers hit its collider.</summary>
     public sealed class PanelButton : MonoBehaviour

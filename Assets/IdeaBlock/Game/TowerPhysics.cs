@@ -1,9 +1,9 @@
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
-using Xyz.Core;
+using IdeaBlock.Core;
 
-namespace Xyz.Game
+namespace IdeaBlock.Game
 {
     /// <summary>
     /// Thirty loose blocks, three to a layer, each layer crossing the one below. Nothing is glued: the tower

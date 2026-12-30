@@ -1,6 +1,6 @@
 using System.Linq;
 
-namespace Xyz.Core
+namespace IdeaBlock.Core
 {
     /// <summary>The weakest and strongest thing a plan needs, and the block that says most about each.</summary>
     public sealed class Verdict

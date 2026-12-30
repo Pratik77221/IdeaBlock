@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Xyz.Game
+namespace IdeaBlock.Game
 {
     /// <summary>
     /// Every sound, made in code. A block rings when you knock on it: dull if the assumption is weak, bright if it is

@@ -1,5 +1,5 @@
 // The words on the blocks. Unlike Unity's built-in text shader, this one is hidden by whatever is in front of it.
-Shader "Xyz/BlockText"
+Shader "IdeaBlock/BlockText"
 {
     Properties
     {

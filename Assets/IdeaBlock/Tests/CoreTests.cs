@@ -2,14 +2,14 @@ using System;
 using System.IO;
 using System.Linq;
 using NUnit.Framework;
-using Xyz.Core;
+using IdeaBlock.Core;
 
-namespace Xyz.Tests
+namespace IdeaBlock.Tests
 {
     public class CoreTests
     {
-        // Unity runs tests from the project folder. XYZ_PROJECT lets them run outside Unity too.
-        static readonly string Plans = Path.Combine(Environment.GetEnvironmentVariable("XYZ_PROJECT") ?? ".", "Assets/XYZ/Resources/Plans");
+        // Unity runs tests from the project folder. IDEABLOCK_PROJECT lets them run outside Unity too.
+        static readonly string Plans = Path.Combine(Environment.GetEnvironmentVariable("IDEABLOCK_PROJECT") ?? ".", "Assets/IdeaBlock/Resources/Plans");
         static string[] Files => Directory.GetFiles(Plans, "*.json").OrderBy(f => f).ToArray();
         static TowerPlan Load(int i) => PlanReader.ReadSaved(File.ReadAllText(Files[i]));
 

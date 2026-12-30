@@ -1,6 +1,6 @@
 {
-    "name": "Xyz.Core",
-    "rootNamespace": "Xyz.Core",
+    "name": "IdeaBlock.Core",
+    "rootNamespace": "IdeaBlock.Core",
     "references": [],
     "includePlatforms": [],
     "excludePlatforms": [],

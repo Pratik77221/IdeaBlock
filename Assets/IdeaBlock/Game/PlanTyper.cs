@@ -3,7 +3,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
-namespace Xyz.Game
+namespace IdeaBlock.Game
 {
     /// <summary>Types a plan, on keys in the room or on a real keyboard.</summary>
     public sealed class PlanTyper : MonoBehaviour

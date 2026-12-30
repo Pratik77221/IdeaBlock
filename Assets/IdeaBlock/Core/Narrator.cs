@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using System.Linq;
 
-namespace Xyz.Core
+namespace IdeaBlock.Core
 {
     /// <summary>Everything the game says about what just happened.</summary>
     public static class Narrator

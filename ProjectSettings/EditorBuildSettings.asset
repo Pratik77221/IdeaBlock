@@ -6,7 +6,7 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/XYZ/Scenes/Main.unity
+    path: Assets/IdeaBlock/Scenes/Main.unity
     guid: 74b502d2b395574805e14307abcc1869
   m_configObjects:
     ByteDance.PICO.XR.Settings: {fileID: 11400000, guid: ba7aab2324b259a4eaeb4f0247f97d97, type: 2}

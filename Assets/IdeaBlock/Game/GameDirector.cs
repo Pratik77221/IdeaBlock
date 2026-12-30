@@ -2,9 +2,9 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
-using Xyz.Core;
+using IdeaBlock.Core;
 
-namespace Xyz.Game
+namespace IdeaBlock.Game
 {
     /// <summary>
     /// Runs the game: choose or type a plan, watch it become a tower, pull blocks out until it falls, then read the

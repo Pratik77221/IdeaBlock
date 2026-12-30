@@ -1,4 +1,4 @@
-# xyz (working title)
+# IdeaBlock
 
 Type a plan. Claude turns it into a wooden tower of 30 blocks, and each block is one assumption the plan rests on.
 Pull blocks out to find out what the plan can do without. When the tower falls, it tells you which assumption failed and
@@ -19,14 +19,14 @@ A tabletop game in a virtual room for PICO OS 6, made with Unity.
 1. Install Unity **6000.3.25f1** with Android Build Support (SDK, NDK and OpenJDK).
 2. Install Git, because Unity downloads PICO's SDK from GitHub.
 3. In Unity Hub choose **Add project from disk** and pick this folder. The first import takes a while.
-4. Open `Assets/XYZ/Scenes/Main.unity` and press Play.
+4. Open `Assets/IdeaBlock/Scenes/Main.unity` and press Play.
 
 No headset is needed in the editor. Point with the mouse, click a block to read it, hold and drag to pull it out, and
 hold the right button to walk round the tower.
 
 ## Run it in the PICO emulator
 
-1. Choose **xyz > Build APK for PICO**. The result is `Builds/xyz.apk`.
+1. Choose **IdeaBlock > Build APK for PICO**. The result is `Builds/ideablock.apk`.
 2. With [pico-cli](https://www.npmjs.com/package/@picoxr/pico-cli) (Node 20 or later):
 
    ```
@@ -35,8 +35,8 @@ hold the right button to walk round the tower.
    pico-cli emulator install --version 6.3 -y
    pico-cli emulator create --version 6.3 -y
    pico-cli emulator start --version 6.3
-   pico-cli app install Builds/xyz.apk
-   pico-cli app launch com.ideablock.xyz
+   pico-cli app install Builds/ideablock.apk
+   pico-cli app launch com.ideablock.app
    ```
 
 3. `pico-cli emulator input mode controller_right` points with a controller, and `eye_hand` with a pinching hand.
@@ -56,25 +56,25 @@ npm start
 For the emulator, forward the port so that the app can reach your computer: `adb reverse tcp:8787 tcp:8787`.
 
 So that judges can type plans too, host the server somewhere public over HTTPS and put its address in
-`Assets/XYZ/Resources/xyz-settings.json` before building. `DAILY_TOWERS` caps how many towers it makes in a day
+`Assets/IdeaBlock/Resources/ideablock-settings.json` before building. `DAILY_TOWERS` caps how many towers it makes in a day
 (200 by default). It also allows four a minute from one address, and behind a hosting proxy everyone may share one address.
 
 ## Where things are
 
 | Feature | Code |
 | --- | --- |
-| Rules: when a layer holds, which block breaks | `Assets/XYZ/Core/TowerRules.cs` |
-| The state of a game, pulling and stacking | `Assets/XYZ/Core/TowerState.cs` |
-| Weakest and strongest points | `Assets/XYZ/Core/Verdict.cs` |
-| Why it fell, in words | `Assets/XYZ/Core/Narrator.cs` |
-| Reading Claude's reply while it streams | `Assets/XYZ/Core/PlanReader.cs` |
-| Asking Claude, ready-made plans, last tower | `Assets/XYZ/Game/PlanArchitect.cs`, `server/` |
-| Block physics, tight and loose pulls, collapse | `Assets/XYZ/Game/TowerPhysics.cs` |
-| Controllers, pinching hands, mouse | `Assets/XYZ/Game/PointerRig.cs` |
-| Typing in the room | `Assets/XYZ/Game/PlanTyper.cs` |
-| Knocks, creaks and crashes, made in code | `Assets/XYZ/Game/SoundKit.cs` |
-| Game flow and panels | `Assets/XYZ/Game/GameDirector.cs`, `Panel.cs` |
-| Tests (Window > General > Test Runner) | `Assets/XYZ/Tests/CoreTests.cs` |
+| Rules: when a layer holds, which block breaks | `Assets/IdeaBlock/Core/TowerRules.cs` |
+| The state of a game, pulling and stacking | `Assets/IdeaBlock/Core/TowerState.cs` |
+| Weakest and strongest points | `Assets/IdeaBlock/Core/Verdict.cs` |
+| Why it fell, in words | `Assets/IdeaBlock/Core/Narrator.cs` |
+| Reading Claude's reply while it streams | `Assets/IdeaBlock/Core/PlanReader.cs` |
+| Asking Claude, ready-made plans, last tower | `Assets/IdeaBlock/Game/PlanArchitect.cs`, `server/` |
+| Block physics, tight and loose pulls, collapse | `Assets/IdeaBlock/Game/TowerPhysics.cs` |
+| Controllers, pinching hands, mouse | `Assets/IdeaBlock/Game/PointerRig.cs` |
+| Typing in the room | `Assets/IdeaBlock/Game/PlanTyper.cs` |
+| Knocks, creaks and crashes, made in code | `Assets/IdeaBlock/Game/SoundKit.cs` |
+| Game flow and panels | `Assets/IdeaBlock/Game/GameDirector.cs`, `Panel.cs` |
+| Tests (Window > General > Test Runner) | `Assets/IdeaBlock/Tests/CoreTests.cs` |
 
 ## Status
 

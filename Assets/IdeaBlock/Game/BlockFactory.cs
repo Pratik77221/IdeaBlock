@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Xyz.Game
+namespace IdeaBlock.Game
 {
     /// <summary>Makes the wooden blocks and everything they are made of. All of it is generated, so there are no art files.</summary>
     public sealed class BlockFactory

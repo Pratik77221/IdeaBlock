@@ -1,0 +1,295 @@
+{
+  "plan": "A food delivery app for student hostels",
+  "layers": [
+    {
+      "need": "Students get hungry late",
+      "blocks": [
+        {
+          "label": "Early canteen",
+          "strength": 4,
+          "claim": "The hostel canteen closes long before students go to bed.",
+          "why": "The timings are painted on the wall, so anyone can check.",
+          "ifWrong": "You are competing with a free dinner downstairs.",
+          "test": "Write down the closing time of three canteens."
+        },
+        {
+          "label": "Hungry students",
+          "strength": 5,
+          "claim": "Students get hungry again a few hours after dinner.",
+          "why": "Anyone who has lived in a hostel can confirm this one.",
+          "ifWrong": "There is no rush hour, so riders sit and wait.",
+          "test": "Count the people at the nearest snack stall at 11 pm for three nights."
+        },
+        {
+          "label": "Late study nights",
+          "strength": 4,
+          "claim": "Many students are still awake after midnight.",
+          "why": "The lights are on, whatever they are really doing.",
+          "ifWrong": "You deliver dinner to people who are asleep.",
+          "test": "Count the lit windows at midnight tonight."
+        }
+      ]
+    },
+    {
+      "need": "Someone can cook it",
+      "blocks": [
+        {
+          "label": "Kitchen deals",
+          "strength": 3,
+          "claim": "Kitchens will give you a share of each order.",
+          "why": "They like extra orders and dislike giving money away.",
+          "ifWrong": "The menu shrinks to the two places that said yes.",
+          "test": "Show three owners a one-page offer with the real percentage on it."
+        },
+        {
+          "label": "Late kitchens",
+          "strength": 4,
+          "claim": "There are enough places cooking near the hostels after 10 pm.",
+          "why": "You can walk past and see their lights on.",
+          "ifWrong": "Hungry students open the app and find nothing to order.",
+          "test": "Walk around campus at 11 pm and list every kitchen still cooking."
+        },
+        {
+          "label": "A short menu",
+          "strength": 4,
+          "claim": "Ten dishes are enough to start with.",
+          "why": "Late at night, most people order the same few things.",
+          "ifWrong": "One cook gets forty different orders and a headache.",
+          "test": "Ask a late kitchen for its five best sellers after 10 pm."
+        }
+      ]
+    },
+    {
+      "need": "Food gets to the room",
+      "blocks": [
+        {
+          "label": "Gate access",
+          "strength": 1,
+          "claim": "Wardens will let riders in, or let students come to the gate.",
+          "why": "Every hostel has its own rules, and nobody has asked a warden yet.",
+          "ifWrong": "Dinner goes cold at the gate while someone looks for the guard.",
+          "test": "Ask three wardens what happens when a delivery comes at 11 pm."
+        },
+        {
+          "label": "Enough riders",
+          "strength": 2,
+          "claim": "You can find a few people willing to deliver late at night.",
+          "why": "Students need money, but they also need sleep.",
+          "ifWrong": "Every order becomes your own evening walk.",
+          "test": "Ask five students if they would ride for two hours, and what they would charge."
+        },
+        {
+          "label": "30 minute trips",
+          "strength": 2,
+          "claim": "A rider can get from kitchen to room in half an hour.",
+          "why": "The distances are short, but gates and stairs take time too.",
+          "ifWrong": "Cold food, refunds, and a very honest group chat.",
+          "test": "Do five deliveries yourself and time them door to door."
+        }
+      ]
+    },
+    {
+      "need": "Students will pay",
+      "blocks": [
+        {
+          "label": "Delivery fee",
+          "strength": 1,
+          "claim": "Students will pay extra to have food brought to them.",
+          "why": "Everyone says yes to this until the fee appears on the screen.",
+          "ifWrong": "There is no money for riders, so there are no riders.",
+          "test": "Take orders by phone for three nights with a real fee, and count who pays."
+        },
+        {
+          "label": "Easy payment",
+          "strength": 5,
+          "claim": "Students can pay by phone in a few seconds.",
+          "why": "Even the tea stall takes phone payments.",
+          "ifWrong": "You carry coins up four floors.",
+          "test": "Pay for one tea by phone and look around you."
+        },
+        {
+          "label": "Fair prices",
+          "strength": 3,
+          "claim": "The food costs about the same as walking there.",
+          "why": "Kitchens may quietly add a little for the app.",
+          "ifWrong": "People use your menu, then walk to the kitchen.",
+          "test": "Compare ten dishes: the price in person, and the price with you."
+        }
+      ]
+    },
+    {
+      "need": "It arrives in one piece",
+      "blocks": [
+        {
+          "label": "Food stays hot",
+          "strength": 3,
+          "claim": "Food can travel by bike and still be worth eating.",
+          "why": "Rice forgives a bumpy ride, and fries never do.",
+          "ifWrong": "The photo and the box stop looking related.",
+          "test": "Carry three dishes across campus and eat them when you arrive."
+        },
+        {
+          "label": "Good boxes",
+          "strength": 4,
+          "claim": "You can get boxes that keep curry on the inside.",
+          "why": "They exist and they are cheap, so this is only shopping.",
+          "ifWrong": "The bag arrives with the curry outside the box.",
+          "test": "Carry one curry up four floors and check the bag."
+        },
+        {
+          "label": "The right order",
+          "strength": 3,
+          "claim": "People get what they asked for.",
+          "why": "One kitchen is easy, and three kitchens in one bag are not.",
+          "ifWrong": "A vegetarian gets a surprise.",
+          "test": "Pack ten mixed orders and have someone else check them."
+        }
+      ]
+    },
+    {
+      "need": "You can build the app",
+      "blocks": [
+        {
+          "label": "Time to build",
+          "strength": 3,
+          "claim": "You can build it between classes.",
+          "why": "Everyone has free evenings until exams appear.",
+          "ifWrong": "Version one arrives after graduation.",
+          "test": "Count the evenings you really had free last week."
+        },
+        {
+          "label": "A simple app",
+          "strength": 4,
+          "claim": "The first version only needs a menu, an order and a payment.",
+          "why": "It is a solved problem, as long as you keep it boring.",
+          "ifWrong": "The launch waits for features nobody asked for.",
+          "test": "Run the first week on a form and a phone, with no app at all."
+        },
+        {
+          "label": "A coder",
+          "strength": 4,
+          "claim": "At least one of you can build it.",
+          "why": "You wrote \"app\", so one of you probably can.",
+          "ifWrong": "The app is a group chat with a logo.",
+          "test": "Build one working order page this weekend."
+        }
+      ]
+    },
+    {
+      "need": "Students hear about it",
+      "blocks": [
+        {
+          "label": "Word of mouth",
+          "strength": 3,
+          "claim": "Happy customers will tell the rest of their corridor.",
+          "why": "It happens with good food, but you can't plan on it.",
+          "ifWrong": "Growth is slower and you put up more posters.",
+          "test": "Ask your first ten customers who told them about it."
+        },
+        {
+          "label": "Hostel groups",
+          "strength": 4,
+          "claim": "You can post in the group chats every hostel already has.",
+          "why": "They exist, and they are full of lost chargers.",
+          "ifWrong": "Nobody sees the launch except your cousins.",
+          "test": "Ask two group admins if you can post once."
+        },
+        {
+          "label": "Launch offer",
+          "strength": 2,
+          "claim": "A cheap first order gets people to try it.",
+          "why": "It works, but it mostly attracts people who like cheap things.",
+          "ifWrong": "You pay for a hundred dinners and keep four customers.",
+          "test": "Offer it to one corridor and count who comes back at full price."
+        }
+      ]
+    },
+    {
+      "need": "They order again",
+      "blocks": [
+        {
+          "label": "Weekly regulars",
+          "strength": 2,
+          "claim": "People who order once will order again without a discount.",
+          "why": "First orders are curiosity, and nobody has seen a second one yet.",
+          "ifWrong": "You have to win the same customer again every Friday.",
+          "test": "Ask ten trial customers to order again at full price, then count."
+        },
+        {
+          "label": "Fair reviews",
+          "strength": 3,
+          "claim": "One bad night will not sink your name on campus.",
+          "why": "Students forgive a lot, but they also screenshot everything.",
+          "ifWrong": "A single cold dinner becomes a legend.",
+          "test": "Offer a refund before anyone asks, and see what they say about you."
+        },
+        {
+          "label": "Quick help",
+          "strength": 2,
+          "claim": "Someone answers when an order goes wrong.",
+          "why": "That someone is you, at midnight, with a class at eight.",
+          "ifWrong": "Your support team is one unread message.",
+          "test": "Answer every complaint within ten minutes for one night."
+        }
+      ]
+    },
+    {
+      "need": "The sums add up",
+      "blocks": [
+        {
+          "label": "Cost per order",
+          "strength": 2,
+          "claim": "The fee is more than you spend to deliver one order.",
+          "why": "It only works if riders carry several orders at once, which is still a hope.",
+          "ifWrong": "Every new customer makes the loss bigger.",
+          "test": "Write out one real order line by line, with the rider paid fairly."
+        },
+        {
+          "label": "Busy nights",
+          "strength": 3,
+          "claim": "There are enough orders every night, not only on Fridays.",
+          "why": "Fridays look great, and nobody has asked Tuesday.",
+          "ifWrong": "Riders wait, get bored, and quit.",
+          "test": "Count orders on a Tuesday, not on a Friday."
+        },
+        {
+          "label": "Small bills",
+          "strength": 2,
+          "claim": "Servers, payments and refunds stay cheap.",
+          "why": "Each one is small, and they all arrive together.",
+          "ifWrong": "The app makes money and you do not.",
+          "test": "List every monthly bill before the first order."
+        }
+      ]
+    },
+    {
+      "need": "It can grow",
+      "blocks": [
+        {
+          "label": "A second campus",
+          "strength": 1,
+          "claim": "What works here will work somewhere else too.",
+          "why": "There is no first campus yet, so this is pure imagination.",
+          "ifWrong": "You stay small and local, which is a perfectly good business.",
+          "test": "Phone one friend at another college and ask about their gate rules."
+        },
+        {
+          "label": "One campus pays",
+          "strength": 3,
+          "claim": "One campus can cover its own running costs.",
+          "why": "The sums look possible, but they are still on a napkin.",
+          "ifWrong": "Adding a second campus just doubles the problem.",
+          "test": "List one month of costs and work out how many orders a night you need."
+        },
+        {
+          "label": "The team stays",
+          "strength": 3,
+          "claim": "The people building this will still be around after exams.",
+          "why": "Everyone is keen now, and internships start in May.",
+          "ifWrong": "You become the rider, the support line and the accountant.",
+          "test": "Ask each person what they are doing next summer."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "plan": "We will finish our hackathon project on time",
+  "layers": [
+    {
+      "need": "You know what to build",
+      "blocks": [
+        {
+          "label": "A small idea",
+          "strength": 3,
+          "claim": "What you want to show fits in the time you have.",
+          "why": "It was small on day one, and it has grown since.",
+          "ifWrong": "You finish half of something big, not all of something small.",
+          "test": "Describe the demo in three sentences and cut whatever is not in them."
+        },
+        {
+          "label": "Clear rules",
+          "strength": 5,
+          "claim": "The judging criteria are written down, and you have read them.",
+          "why": "They are published, so there is nothing to guess.",
+          "ifWrong": "You polish the part nobody scores.",
+          "test": "Match each criterion to one moment in your demo."
+        },
+        {
+          "label": "An easy story",
+          "strength": 4,
+          "claim": "You can explain the project in one sentence, and people get it.",
+          "why": "You know who is judging and what they look for.",
+          "ifWrong": "Judges watch the whole video and ask what it does.",
+          "test": "Say it in one sentence to someone who knows nothing about it."
+        }
+      ]
+    },
+    {
+      "need": "You have the time",
+      "blocks": [
+        {
+          "label": "Energy left",
+          "strength": 2,
+          "claim": "The team still has some energy in the final week.",
+          "why": "You all plan to sleep, as every team does.",
+          "ifWrong": "The last note in the project just says \"a\".",
+          "test": "Pick one evening off this week and really take it."
+        },
+        {
+          "label": "Enough hours",
+          "strength": 3,
+          "claim": "The whole team can really put in the time they promised.",
+          "why": "Everyone said yes, but nobody has opened a calendar.",
+          "ifWrong": "Two people build, and two people send encouraging messages.",
+          "test": "Put four work sessions in everyone's calendar today."
+        },
+        {
+          "label": "Free weekends",
+          "strength": 2,
+          "claim": "Weekends belong to the project until it is done.",
+          "why": "Your weekends already know some other people.",
+          "ifWrong": "Saturday becomes a wedding, and Sunday becomes recovery.",
+          "test": "Ask everyone which weekends are already taken."
+        }
+      ]
+    },
+    {
+      "need": "You work as a team",
+      "blocks": [
+        {
+          "label": "Clear roles",
+          "strength": 3,
+          "claim": "Everyone knows which part is theirs.",
+          "why": "You talked about it once, and three people remember it differently.",
+          "ifWrong": "Two people build the menu, and nobody builds the game.",
+          "test": "Write one name next to each part, and only one."
+        },
+        {
+          "label": "Someone decides",
+          "strength": 3,
+          "claim": "When you disagree, one person can settle it.",
+          "why": "You are all polite, which is lovely and slow.",
+          "ifWrong": "You discuss the button colour until Sunday.",
+          "test": "Agree now who has the last word on what gets cut."
+        },
+        {
+          "label": "Quick replies",
+          "strength": 3,
+          "claim": "People answer within a few hours.",
+          "why": "The group chat is busy, mostly with jokes.",
+          "ifWrong": "A two-minute question waits for two days.",
+          "test": "Ask one question tonight and time the answer."
+        }
+      ]
+    },
+    {
+      "need": "Everyone can build",
+      "blocks": [
+        {
+          "label": "Working laptops",
+          "strength": 4,
+          "claim": "Each person can run the project on their own machine.",
+          "why": "It already runs for one of you, so the rest is setup.",
+          "ifWrong": "The first days go to error messages.",
+          "test": "Have everyone run the empty project and send a screenshot."
+        },
+        {
+          "label": "Shared code",
+          "strength": 4,
+          "claim": "The code lives in one place and everyone can save to it.",
+          "why": "You know how to do this, and it takes ten minutes.",
+          "ifWrong": "The final version is on a laptop that's on a train.",
+          "test": "Have each person save one small change today."
+        },
+        {
+          "label": "Same tools",
+          "strength": 4,
+          "claim": "Everyone uses the same version of everything.",
+          "why": "It is one list in one message.",
+          "ifWrong": "It works perfectly, on one computer in the world.",
+          "test": "Write down the exact versions and pin them in the chat."
+        }
+      ]
+    },
+    {
+      "need": "The main part works",
+      "blocks": [
+        {
+          "label": "Core works early",
+          "strength": 1,
+          "claim": "The main interaction runs from start to finish a week early.",
+          "why": "This is a hope with a date on it.",
+          "ifWrong": "Testing, polish and video all fight over the last night.",
+          "test": "Pick a day this week for one ugly but complete run."
+        },
+        {
+          "label": "The parts fit",
+          "strength": 2,
+          "claim": "What each person builds works when you join it up.",
+          "why": "It usually does in the end, after an evening nobody planned for.",
+          "ifWrong": "Everything works, just not at the same time.",
+          "test": "Join two unfinished parts tomorrow and see what breaks."
+        },
+        {
+          "label": "No monster bug",
+          "strength": 2,
+          "claim": "Nothing serious breaks in the last few days.",
+          "why": "Something always does, and it likes weekends.",
+          "ifWrong": "You lose a day you had already spent.",
+          "test": "Keep the last two days empty, and defend them."
+        }
+      ]
+    },
+    {
+      "need": "It looks finished",
+      "blocks": [
+        {
+          "label": "Art and sound",
+          "strength": 3,
+          "claim": "The models, icons and sounds are ready when you need them.",
+          "why": "Free ones exist, and choosing them takes longer than you think.",
+          "ifWrong": "The demo is held together by grey boxes.",
+          "test": "Fill a folder with placeholder files today."
+        },
+        {
+          "label": "Readable text",
+          "strength": 4,
+          "claim": "People can read every label in the video.",
+          "why": "You can check this on a phone in ten seconds.",
+          "ifWrong": "Judges squint, shrug, and move on.",
+          "test": "Watch your screen recording on the smallest phone you have."
+        },
+        {
+          "label": "One style",
+          "strength": 3,
+          "claim": "All the screens look like the same project.",
+          "why": "Four people have four favourite blues.",
+          "ifWrong": "It looks like four projects that met at a party.",
+          "test": "Pick two colours and one font tonight."
+        }
+      ]
+    },
+    {
+      "need": "Other people get it",
+      "blocks": [
+        {
+          "label": "A friend tests it",
+          "strength": 2,
+          "claim": "Someone outside the team tries it before you submit.",
+          "why": "Nobody has been asked, and friends are busy too.",
+          "ifWrong": "You miss the one confusing button everyone else sees.",
+          "test": "Ask one friend today and agree on a time."
+        },
+        {
+          "label": "Short guide",
+          "strength": 4,
+          "claim": "There is a half-page guide for testing it.",
+          "why": "It is half a page, so it only needs someone to start.",
+          "ifWrong": "The judge installs it and meets a blank screen.",
+          "test": "Write the five steps now, while you remember them."
+        },
+        {
+          "label": "First ten seconds",
+          "strength": 3,
+          "claim": "A new player knows what to do without help.",
+          "why": "You know what to do, which proves nothing.",
+          "ifWrong": "The judge taps everywhere except the right place.",
+          "test": "Hand it to someone and say nothing for a minute."
+        }
+      ]
+    },
+    {
+      "need": "The demo survives",
+      "blocks": [
+        {
+          "label": "Five clean runs",
+          "strength": 2,
+          "claim": "It works from start to finish five times in a row.",
+          "why": "Demos know when they are being watched.",
+          "ifWrong": "You describe what would have happened.",
+          "test": "Run it five times in a row and count the clean runs."
+        },
+        {
+          "label": "Charged laptop",
+          "strength": 5,
+          "claim": "The laptop is charged on the day.",
+          "why": "This one is in your hands, and in your bag.",
+          "ifWrong": "The demo ends at four percent.",
+          "test": "Put a second charger in the bag now."
+        },
+        {
+          "label": "Backup copy",
+          "strength": 4,
+          "claim": "You keep yesterday's working version somewhere safe.",
+          "why": "It is one copy in one folder.",
+          "ifWrong": "The last fix breaks everything, and there is no way back.",
+          "test": "Save a copy today and write \"works\" on it."
+        }
+      ]
+    },
+    {
+      "need": "The video gets made",
+      "blocks": [
+        {
+          "label": "One day to film",
+          "strength": 2,
+          "claim": "You can film, edit and upload a good video in a single day.",
+          "why": "Filming takes an hour, and choosing takes the rest of the day.",
+          "ifWrong": "The best work you did never makes it into the video.",
+          "test": "Film a rough version now, on a phone, in ten minutes."
+        },
+        {
+          "label": "Clean recording",
+          "strength": 3,
+          "claim": "You can record the screen without stutters.",
+          "why": "It works until two other programs open.",
+          "ifWrong": "The video looks like a slideshow of your game.",
+          "test": "Record one minute tonight and watch it back."
+        },
+        {
+          "label": "A short script",
+          "strength": 3,
+          "claim": "You know what to say, second by second.",
+          "why": "There is a script in your head, and it is eight minutes long.",
+          "ifWrong": "You run out of time before the good part.",
+          "test": "Read it aloud with a timer."
+        }
+      ]
+    },
+    {
+      "need": "You press submit",
+      "blocks": [
+        {
+          "label": "Early upload",
+          "strength": 3,
+          "claim": "You submit a few hours before the deadline, not a few minutes.",
+          "why": "You know you should, and so does everyone else online at 11:58.",
+          "ifWrong": "A slow connection decides your result.",
+          "test": "Set your own deadline for the day before."
+        },
+        {
+          "label": "Forms filled in",
+          "strength": 4,
+          "claim": "The title, description and licence are written before the last day.",
+          "why": "None of it is hard, so it only needs someone to start.",
+          "ifWrong": "You write the description at midnight, and it shows.",
+          "test": "Fill in the submission form with placeholder text today."
+        },
+        {
+          "label": "Working links",
+          "strength": 4,
+          "claim": "Every link opens for someone who is not you.",
+          "why": "You can test it in a private window.",
+          "ifWrong": "The judge has to ask for permission to see your video.",
+          "test": "Open every link in a private window."
+        }
+      ]
+    }
+  ]
+}

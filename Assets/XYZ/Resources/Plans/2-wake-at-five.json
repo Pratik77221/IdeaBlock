@@ -1,0 +1,295 @@
+{
+  "plan": "I will wake up at 5am every day",
+  "layers": [
+    {
+      "need": "There is a point to it",
+      "blocks": [
+        {
+          "label": "A real reason",
+          "strength": 3,
+          "claim": "There is something at 5 am you want more than sleep.",
+          "why": "There is a reason, but \"be better\" is hard to start at 5 am.",
+          "ifWrong": "At 5:01 the bed has the better argument.",
+          "test": "Write down exactly what you will do in the first 20 minutes."
+        },
+        {
+          "label": "A first task",
+          "strength": 3,
+          "claim": "You know what to do first, without deciding at 5 am.",
+          "why": "You have ideas, and ideas are heavy before sunrise.",
+          "ifWrong": "You make tea and stare at a wall, which is also fine.",
+          "test": "Write one task on paper and leave it by the kettle."
+        },
+        {
+          "label": "It feels worth it",
+          "strength": 3,
+          "claim": "The extra time feels good enough to repeat.",
+          "why": "Quiet mornings are lovely, once you are awake enough to notice.",
+          "ifWrong": "You stop in week three and feel oddly relieved.",
+          "test": "After three mornings, write down what you did with them."
+        }
+      ]
+    },
+    {
+      "need": "You go to bed early",
+      "blocks": [
+        {
+          "label": "Asleep by ten",
+          "strength": 1,
+          "claim": "On most nights you are really asleep by 10 pm.",
+          "why": "The plan is all about the morning and says nothing about the night before.",
+          "ifWrong": "You are not waking up early, you are just sleeping less.",
+          "test": "Note the time you really fall asleep for five nights."
+        },
+        {
+          "label": "Quiet evenings",
+          "strength": 2,
+          "claim": "Work, family and friends leave your last hour alone.",
+          "why": "One late call a week is enough to break this.",
+          "ifWrong": "Bedtime moves, and the alarm does not.",
+          "test": "Look at last week and count the evenings that ended when you wanted."
+        },
+        {
+          "label": "Phone away",
+          "strength": 2,
+          "claim": "Your phone is out of reach before bed.",
+          "why": "It takes ten seconds, and it feels like a year.",
+          "ifWrong": "Five minutes of scrolling ends at midnight.",
+          "test": "Charge it in the kitchen tonight."
+        }
+      ]
+    },
+    {
+      "need": "You fall asleep",
+      "blocks": [
+        {
+          "label": "No late coffee",
+          "strength": 3,
+          "claim": "You stop drinking coffee after lunch.",
+          "why": "You can do it, if nobody offers you one at four.",
+          "ifWrong": "Your eyes are closed and your brain is making lists.",
+          "test": "Skip the afternoon cup for three days and compare your sleep."
+        },
+        {
+          "label": "Dark bedroom",
+          "strength": 4,
+          "claim": "Your room is dark and quiet enough to fall asleep early.",
+          "why": "Curtains exist, and you can check tonight.",
+          "ifWrong": "You lie there listening to the neighbours having more fun.",
+          "test": "Turn everything off at ten and see what still glows or hums."
+        },
+        {
+          "label": "Tired by ten",
+          "strength": 4,
+          "claim": "By ten you are tired enough to sleep.",
+          "why": "After a few 5 am starts this takes care of itself.",
+          "ifWrong": "You lie in the dark planning an even better you.",
+          "test": "Go to bed at ten tonight and see how long it takes."
+        }
+      ]
+    },
+    {
+      "need": "You sleep enough",
+      "blocks": [
+        {
+          "label": "Seven hours",
+          "strength": 2,
+          "claim": "Going to bed earlier gives you enough sleep to keep going.",
+          "why": "It needs a free evening and an early bedtime, every time.",
+          "ifWrong": "By Thursday you are running on biscuits.",
+          "test": "Count last night's real hours, not the hours in bed."
+        },
+        {
+          "label": "Early dinner",
+          "strength": 3,
+          "claim": "You finish dinner a few hours before bed.",
+          "why": "It works at home, and restaurants have other ideas.",
+          "ifWrong": "Your stomach starts its shift when you end yours.",
+          "test": "Eat by seven for three days and see how you sleep."
+        },
+        {
+          "label": "Calm nights",
+          "strength": 3,
+          "claim": "Nothing wakes you at 2 am.",
+          "why": "This one depends on the neighbour's dog.",
+          "ifWrong": "You meet 5 am from the wrong side.",
+          "test": "Count how often you woke up this week."
+        }
+      ]
+    },
+    {
+      "need": "The alarm gets through",
+      "blocks": [
+        {
+          "label": "Across the room",
+          "strength": 4,
+          "claim": "The alarm is too far away to hit from bed.",
+          "why": "It is one move, and you only make it once.",
+          "ifWrong": "Your hand turns it off without telling you.",
+          "test": "Put it by the door tonight."
+        },
+        {
+          "label": "Working alarm",
+          "strength": 5,
+          "claim": "You hear an alarm and wake up when it rings.",
+          "why": "You already do this for flights and exams.",
+          "ifWrong": "You sleep through it, and the rest of the plan never starts.",
+          "test": "Set it for 5 am tomorrow and see what happens."
+        },
+        {
+          "label": "Backup alarm",
+          "strength": 4,
+          "claim": "A second alarm rings five minutes later.",
+          "why": "It costs nothing and it never sleeps in.",
+          "ifWrong": "One flat battery ends the whole streak.",
+          "test": "Set an old phone for 5:05."
+        }
+      ]
+    },
+    {
+      "need": "You get out of bed",
+      "blocks": [
+        {
+          "label": "No snoozing",
+          "strength": 2,
+          "claim": "When the alarm rings you get up the first time.",
+          "why": "Past mornings may disagree, and only you have seen them.",
+          "ifWrong": "5 am becomes 5:40, and then it becomes 7.",
+          "test": "Count your snoozes this week before you change anything."
+        },
+        {
+          "label": "Clothes ready",
+          "strength": 4,
+          "claim": "Tomorrow's clothes are ready the night before.",
+          "why": "It is two minutes of work, and you control all of it.",
+          "ifWrong": "You look for socks in the dark and give up.",
+          "test": "Put them on the chair before you brush your teeth."
+        },
+        {
+          "label": "Cold mornings",
+          "strength": 2,
+          "claim": "You still get up when it is dark and cold.",
+          "why": "The plan was made on a nice day.",
+          "ifWrong": "You become a summer early riser.",
+          "test": "Try it on the worst morning this week, not the best one."
+        }
+      ]
+    },
+    {
+      "need": "You stay awake",
+      "blocks": [
+        {
+          "label": "Morning coffee",
+          "strength": 4,
+          "claim": "A hot drink helps you through the first half hour.",
+          "why": "It has a long record of service.",
+          "ifWrong": "The first half hour is slower, and you survive.",
+          "test": "Set up the kettle the night before."
+        },
+        {
+          "label": "Bright light",
+          "strength": 4,
+          "claim": "You switch on a bright light straight away.",
+          "why": "It is one switch, and it works on almost everybody.",
+          "ifWrong": "Your brain files all of this under \"night\".",
+          "test": "Turn on every light in the room tomorrow at 5."
+        },
+        {
+          "label": "Up by 5:10",
+          "strength": 3,
+          "claim": "Ten minutes after the alarm you are up and moving.",
+          "why": "Easy on day one, less easy on a cold day twelve.",
+          "ifWrong": "You are awake, but only your phone knows it.",
+          "test": "Time yourself from the alarm to the kitchen tomorrow."
+        }
+      ]
+    },
+    {
+      "need": "The house is fine with it",
+      "blocks": [
+        {
+          "label": "Nobody minds",
+          "strength": 3,
+          "claim": "The people you live with are fine with a 5 am alarm.",
+          "why": "They have not been asked, and they will have opinions.",
+          "ifWrong": "You get a nickname, and it is not a kind one.",
+          "test": "Ask them tonight, and offer to make the coffee."
+        },
+        {
+          "label": "A quiet house",
+          "strength": 4,
+          "claim": "Nobody needs you before six.",
+          "why": "Most of the house is asleep, which is the whole idea.",
+          "ifWrong": "Your quiet hour becomes an early shift.",
+          "test": "Listen for one morning and write down who is up."
+        },
+        {
+          "label": "Quiet kitchen",
+          "strength": 3,
+          "claim": "You can make breakfast without waking anyone.",
+          "why": "Kettles are somehow louder at 5 am.",
+          "ifWrong": "You now cook breakfast for everyone, at 5 am.",
+          "test": "Boil the kettle at 5 and listen for doors."
+        }
+      ]
+    },
+    {
+      "need": "It survives bad days",
+      "blocks": [
+        {
+          "label": "Weekends too",
+          "strength": 1,
+          "claim": "You do this on Saturday and Sunday as well.",
+          "why": "You wrote \"every day\", and Saturday has not agreed to that.",
+          "ifWrong": "Monday feels like a different time zone.",
+          "test": "Try one Saturday before you promise all of them."
+        },
+        {
+          "label": "Late nights",
+          "strength": 2,
+          "claim": "After a late night you still get up at 5.",
+          "why": "Weddings and deadlines do not end at nine.",
+          "ifWrong": "One party costs you the whole week.",
+          "test": "Decide now what you do the morning after a late night."
+        },
+        {
+          "label": "Travel days",
+          "strength": 2,
+          "claim": "You keep it up in hotels and on trips.",
+          "why": "New beds, new time zones, and breakfast until eleven.",
+          "ifWrong": "The habit stays at home when you leave.",
+          "test": "Plan the first morning of your next trip."
+        }
+      ]
+    },
+    {
+      "need": "It becomes a habit",
+      "blocks": [
+        {
+          "label": "The first month",
+          "strength": 2,
+          "claim": "You keep going after the excitement is gone.",
+          "why": "The first week is easy, and nobody talks about week three.",
+          "ifWrong": "This becomes a nice story about last spring.",
+          "test": "Promise yourself seven days, not forever."
+        },
+        {
+          "label": "Keeping track",
+          "strength": 4,
+          "claim": "You mark every morning on a calendar.",
+          "why": "A pen and a wall are enough.",
+          "ifWrong": "It feels like every day, and the wall says otherwise.",
+          "test": "Hang a calendar where you make coffee."
+        },
+        {
+          "label": "Missed days",
+          "strength": 3,
+          "claim": "One missed morning does not end it.",
+          "why": "You know this today, and you will forget it on the day.",
+          "ifWrong": "One bad Tuesday ends the whole plan.",
+          "test": "Write your rule for a missed day on the calendar."
+        }
+      ]
+    }
+  ]
+}

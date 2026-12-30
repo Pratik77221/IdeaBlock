@@ -86,3 +86,7 @@ This is a first base version.
 - Not built: passthrough, multiplayer, voice input.
 
 Project and XR settings start from [PICO's OpenXR template](https://github.com/Pico-Developer/PICO-Unity-Project-Templates).
+
+## Credits
+
+Made by [Pratik77221](https://github.com/Pratik77221), with Claude as coding assistant.
